@@ -17,7 +17,7 @@
       <img src="https://img.shields.io/badge/GitHub-Kinrei--R-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
     <a href="https://www.youtube.com" target="_blank">
-      <img src="https://img.shields.io/badge/YouTube-Kinrei_Studio-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+      <img src="https://img.shields.io/badge/YouTube-RiTiX_Nightcore-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
     </a>
   </p>
 </div>
