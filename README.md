@@ -31,10 +31,10 @@ I build full-stack web products, lead a small creative-tech collective, and edit
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**Kinrei EWS**](https://github.com/Kinrei-X) | Dengue Early Warning & Dispatch System. Hackathon-finalist ML platform with a multi-ward dashboard covering 60 wards across five Bangladesh city corporations. Model: MAE 1.10, R² 0.72. | FastAPI, HistGradientBoosting, vanilla JS |
-| [**Kin**](https://github.com/Kinrei-R) *(in progress)* | Open-source real-time music-sharing Android app using media notification listeners (Spotify & stock players). | Kotlin, Jetpack Compose |
+| [**Kinrei EWS**](https://github.com/Kinrei-R/Kinrei-Ews) | Dengue Early Warning & Dispatch System. Hackathon-finalist ML platform with a multi-ward dashboard covering 60 wards across five Bangladesh city corporations. Model: MAE 1.10, R² 0.72. | FastAPI, HistGradientBoosting, vanilla JS |
+| [**Kin**](https://github.com/Kinrei-R/Kin) *(in progress)* | Open-source real-time music-sharing Android app using media notification listeners (Spotify & stock players). | Kotlin, Jetpack Compose |
 | [**Universal Express Services / RemitMoni**](https://universalexpressservices.com) | Full-stack web platform and financial service application for international operations. | Full-stack web |
-| [**Harbor Charity Web App**](https://github.com/Kinrei-R) | Donation and charity management platform. | Laravel, MySQL |
+| [**Aether-Nova**](https://github.com/Kinrei-R/Aether-Nova) | A 3D space action RPG built in pure C with custom 3D projection, adaptive procedural audio, and a fixed-timestep engine. Developed under Kinrei Interactive. | C |
 | [**IELTS CARE**](https://ieltscarectg.netlify.app) | Responsive, conversion-focused website designed and deployed for an educational consultancy. | Web |
 
 ---
