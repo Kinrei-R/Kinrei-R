@@ -77,7 +77,6 @@ I build full-stack web products, lead a small creative-tech collective, and edit
 
 ### Beyond the Screen
 
-- **Training:** heavy resistance work for explosive power, plus shadowboxing.
 - **Games:** story-driven RPGs and stealth action (*Assassin's Creed*, *Cyberpunk 2077*, *Middle-earth: Shadow of Mordor*).
 - **Languages:** Bengali, English, Hindi (fluent spoken); learning German; exploring Japanese.
 
