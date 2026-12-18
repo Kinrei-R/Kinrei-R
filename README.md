@@ -24,18 +24,28 @@
 
 ---
 
-###  About Me
+### About Me
 
 I am a full-stack developer, Computer Science & Engineering undergraduate at **East Delta University**, and the founder of **Kinrei**—a multidisciplinary tech and creative collective. Driven by an obsession with innovation and a relentless thirst for mastery, I bridge the gap between robust backend architecture, sleek user interfaces, and high-impact visual storytelling.
 
--  **Currently Building:** [**Kin**](https://github.com/Kinrei-R) — An open-source Android music-sharing application being built while diving deep into Kotlin and Jetpack Compose.
--  **Current Mission:** Scaling **Kinrei** from an informal collective of developers, designers, and editors into a full-fledged professional creative & tech studio.
--  **Focus Areas:** Full-stack web engineering, AI integration in web & creative workflows, and competitive hackathons.
--  **Teaching & Mentorship:** Technical Teaching Assistant & Course Counselor (Python, Django, Advanced Excel) and private academic tutor in Mathematics, ICT, and Computer Science.
+- **Currently Building:** [**Kin**](https://github.com/Kinrei-R) — An open-source Android music-sharing application being built while diving deep into Kotlin and Jetpack Compose.
+- **Current Mission:** Scaling **Kinrei** from an informal collective of developers, designers, and editors into a full-fledged professional creative & tech studio.
+- **Focus Areas:** Full-stack web engineering, AI fluency & integration in web/creative workflows, and competitive hackathons.
+- **Teaching & Mentorship:** Technical Teaching Assistant & Course Counselor (Python, Django, Advanced Excel) and private academic tutor in Mathematics, ICT, and Computer Science.
 
 ---
 
-###  Tech Stack & Arsenal
+### Certifications & Recent Achievements
+
+| Credential | Issuer | Issued | Verification |
+| :--- | :--- | :--- | :--- |
+| **AI Fluency: Framework and Foundations** | Claude Academy | Dec 18, 2026 | [Verify Badge](https://academy.claude.com/verify/b42d93614aad8a3348ab84200b18c47c) |
+| **Claude 101** | Claude Academy | Dec 18, 2026 | [Verify Badge](https://academy.claude.com/verify/89556f189332d02d2f72972460510783) |
+| **AI Capabilities and Limitations** | Claude Academy | Dec 18, 2026 | [Verify Badge](https://academy.claude.com/verify/7da115bdd842185539083c2f03e30587) |
+
+---
+
+### Tech Stack & Arsenal
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
@@ -47,7 +57,7 @@ I am a full-stack developer, Computer Science & Engineering undergraduate at **E
 
 ---
 
-###  Featured Work
+### Featured Work
 
 - **[Kin (Android App — In Progress)](https://github.com/Kinrei-R):** An open-source real-time music-sharing Android application being developed with Kotlin, Jetpack Compose, and media notification listener services.
 - **[Universal Express Services / RemitMoni](https://github.com/Kinrei-R):** Full-stack web platform and financial service application built for international operations.
@@ -56,7 +66,7 @@ I am a full-stack developer, Computer Science & Engineering undergraduate at **E
 
 ---
 
-###  Beyond the Screen
+### Beyond the Screen
 
 - **Strength & Conditioning:** Dedicated to heavy resistance training for explosive power alongside regular shadowboxing routines.
 - **Gaming:** Passionate about story-driven RPGs, tactical stealth, and immersive open-world action titles (*Assassin's Creed*, *Cyberpunk 2077*, *Middle-earth: Shadow of Mordor*).
