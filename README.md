@@ -37,6 +37,8 @@ I am a full-stack developer, Computer Science & Engineering undergraduate at **E
 
 ### Certifications & Recent Achievements
 
+- **Finalist — EDU AI Engineering Hackathon 2026 (Team Lead, Team Kinrei):** Presented by Xponent & organized by EDU Computer Club, East Delta University (Nov 21–27, 2026). Led a 10-member team building **Kinrei EWS (Dengue Early Warning & Dispatch System)** — an AI-driven urban health system with FastAPI, HistGradientBoosting, and a vanilla JS dashboard.
+
 | Credential | Issuer | Issued | Verification |
 | :--- | :--- | :--- | :--- |
 | **AI Fluency: Framework and Foundations** | Claude Academy | Dec 18, 2026 | [Verify Badge](https://academy.claude.com/verify/b42d93614aad8a3348ab84200b18c47c) |
@@ -59,6 +61,7 @@ I am a full-stack developer, Computer Science & Engineering undergraduate at **E
 
 ### Featured Work
 
+- **[Kinrei EWS (Dengue Early Warning & Dispatch System)](https://github.com/Kinrei-X):** Hackathon finalist project built with FastAPI, HistGradientBoosting (MAE 1.10, R² 0.72), and a multi-ward dashboard covering 60 wards across five Bangladesh city corporations.
 - **[Kin (Android App — In Progress)](https://github.com/Kinrei-R):** An open-source real-time music-sharing Android application being developed with Kotlin, Jetpack Compose, and media notification listener services.
 - **[Universal Express Services / RemitMoni](https://github.com/Kinrei-R):** Full-stack web platform and financial service application built for international operations.
 - **[Harbor Charity Web Application](https://github.com/Kinrei-R):** A full-stack donation and charity management platform built with Laravel and MySQL.
