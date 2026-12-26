@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:4f8a8b&height=180&section=header&fontColor=ffffff&fontAlignY=36" width="100%" alt="Muntasir Rifat" />
-
 <img width="1441" height="302" alt="Kinrei-R Banner" src="https://github.com/user-attachments/assets/6fd8c390-3192-4a0e-98bd-2e9c2cff4412" />
 
 <h1>Muntasir Rifat</h1>
