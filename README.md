@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:4f8a8b&height=180&section=header&text=Muntasir%20Rifat&fontSize=46&fontColor=ffffff&fontAlignY=36" width="100%" alt="Muntasir Rifat" />
+
 <img width="1441" height="302" alt="Kinrei-R Banner" src="https://github.com/user-attachments/assets/6fd8c390-3192-4a0e-98bd-2e9c2cff4412" />
 
 <h1>Muntasir Rifat</h1>
@@ -98,5 +100,7 @@ I build full-stack web products, lead a small creative-tech collective, and edit
   <a href="https://www.facebook.com/muntasir.rifat.1"><img src="https://img.shields.io/badge/Facebook-muntasir.rifat.1-0F172A?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <img src="https://img.shields.io/badge/Discord-muntasir__rifat-181717?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: muntasir_rifat" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:4f8a8b&height=100&section=footer" width="100%" alt="" />
 
 </div>
